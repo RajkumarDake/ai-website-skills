@@ -1,0 +1,6 @@
+# Cloudflare PAGES only. Put this file at public/_headers.
+# Stops the *.pages.dev copy being indexed (duplicate content). Your custom domain is unaffected.
+# Use the production pages.dev host (Workers & Pages -> project -> Domains), not a hashed preview URL.
+# There must be exactly two spaces before X-Robots-Tag.
+https://<project>.pages.dev/*
+  X-Robots-Tag: noindex
