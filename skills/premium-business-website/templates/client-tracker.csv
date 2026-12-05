@@ -1,0 +1,2 @@
+client,type,city,domain,package,price_inr,deposit_date,launch_date,maintenance_plan,monthly_inr,domain_renewal,registrar,cloudflare_account,gbp_access,ga4_id,booking_path,languages,status,notes
+Example Lake View Hotel,hotel,Udaipur,example-hotel.com,Business,55000,2026-12-10,2027-01-15,Growth,3000,2027-12-10,Spaceship,client,manager,G-XXXXXXX,engine+whatsapp,en|hi,building,example row

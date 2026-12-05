@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://example.com/#business",
+  "name": "Example Banquet Hall",
+  "url": "https://example.com/",
+  "image": [
+    "https://example.com/og/home.jpg"
+  ],
+  "telephone": "+91-98765-43213",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "12 Lake Palace Road",
+    "addressLocality": "Udaipur",
+    "addressRegion": "Rajasthan",
+    "postalCode": "313001",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 24.58,
+    "longitude": 73.69
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+    }
+  ],
+  "priceRange": "₹₹₹",
+  "sameAs": []
+}

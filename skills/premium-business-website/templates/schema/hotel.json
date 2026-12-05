@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Hotel",
+  "@id": "https://example-hotel.com/#business",
+  "name": "Example Lake View Hotel",
+  "url": "https://example-hotel.com/",
+  "logo": "https://example-hotel.com/logo.png",
+  "image": [
+    "https://example-hotel.com/og/home.jpg",
+    "https://example-hotel.com/og/deluxe-room.jpg"
+  ],
+  "description": "Boutique lake-view hotel in Udaipur with 18 rooms, rooftop breakfast and airport pickup.",
+  "telephone": "+91-98765-43210",
+  "email": "bookings@example-hotel.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "12 Lake Palace Road",
+    "addressLocality": "Udaipur",
+    "addressRegion": "Rajasthan",
+    "postalCode": "313001",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 24.5764,
+    "longitude": 73.6835
+  },
+  "hasMap": "https://maps.app.goo.gl/EXAMPLE",
+  "checkinTime": "13:00",
+  "checkoutTime": "11:00",
+  "numberOfRooms": 18,
+  "petsAllowed": false,
+  "priceRange": "₹4,500 – ₹12,000",
+  "amenityFeature": [
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Free Wi-Fi",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Rooftop restaurant",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Airport pickup",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Parking",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Air conditioning",
+      "value": true
+    }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/examplehotel",
+    "https://www.facebook.com/examplehotel",
+    "https://www.tripadvisor.in/Hotel_Review-EXAMPLE"
+  ]
+}

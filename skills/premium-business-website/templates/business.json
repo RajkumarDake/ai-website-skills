@@ -1,0 +1,89 @@
+{
+  "type": "Hotel",
+  "name": "[[PLACEHOLDER: business name exactly as on Google Business Profile]]",
+  "legalName": "",
+  "tagline": "",
+  "domain": "example.com",
+  "description": "[[PLACEHOLDER: one-sentence description]]",
+  "locality": "[[PLACEHOLDER: area]]",
+  "city": "",
+  "region": "",
+  "postalCode": "",
+  "country": "IN",
+  "streetAddress": "",
+  "geo": {
+    "lat": null,
+    "lng": null
+  },
+  "mapsUrl": "",
+  "directionsUrl": "",
+  "phone": {
+    "e164": "+910000000000",
+    "display": "+91 00000 00000"
+  },
+  "whatsapp": {
+    "e164": "+910000000000",
+    "defaultMessage": "Hi, I found you on your website. "
+  },
+  "email": "bookings@example.com",
+  "hours": [
+    {
+      "days": [
+        "Mo",
+        "Tu",
+        "We",
+        "Th",
+        "Fr",
+        "Sa",
+        "Su"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ],
+  "specialHours": [],
+  "checkinTime": "13:00",
+  "checkoutTime": "11:00",
+  "numberOfRooms": null,
+  "servesCuisine": [],
+  "priceRange": "",
+  "booking": {
+    "type": "whatsapp|form|engine|platform",
+    "engineName": "",
+    "engineBaseUrl": "",
+    "params": {
+      "checkIn": "",
+      "checkOut": "",
+      "adults": "",
+      "children": "",
+      "room": ""
+    },
+    "reserveUrl": "/contact/"
+  },
+  "orderOnline": [],
+  "rating": {
+    "value": null,
+    "count": null,
+    "source": "Google",
+    "url": "",
+    "updated": ""
+  },
+  "reviewUrl": "",
+  "social": {
+    "instagram": "",
+    "facebook": "",
+    "youtube": "",
+    "tripadvisor": "",
+    "zomato": "",
+    "swiggy": ""
+  },
+  "brand": {
+    "accent": "#0066cc",
+    "logo": "src/assets/logo.svg"
+  },
+  "gstin": "",
+  "fssai": "",
+  "languages": [
+    "en"
+  ]
+}

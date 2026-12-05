@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "@id": "https://example-cafe.in/#business",
+  "name": "Example Brew Cafe",
+  "url": "https://example-cafe.in/",
+  "image": [
+    "https://example-cafe.in/og/home.jpg"
+  ],
+  "telephone": "+91-98765-43212",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Plot 7, Road No. 36, Jubilee Hills",
+    "addressLocality": "Hyderabad",
+    "addressRegion": "Telangana",
+    "postalCode": "500033",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 17.4313,
+    "longitude": 78.4071
+  },
+  "servesCuisine": [
+    "Coffee",
+    "Bakery",
+    "Breakfast"
+  ],
+  "priceRange": "₹₹",
+  "menu": "https://example-cafe.in/menu/",
+  "acceptsReservations": false,
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "22:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "09:00",
+      "closes": "23:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/examplebrew"
+  ]
+}

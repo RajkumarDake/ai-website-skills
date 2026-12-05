@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://example-restaurant.com/#business",
+  "name": "Example Rooftop Kitchen",
+  "url": "https://example-restaurant.com/",
+  "image": [
+    "https://example-restaurant.com/og/home.jpg"
+  ],
+  "description": "Rooftop Rajasthani and North Indian restaurant facing the lake, open till midnight.",
+  "telephone": "+91-98765-43211",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "12 Lake Palace Road",
+    "addressLocality": "Udaipur",
+    "addressRegion": "Rajasthan",
+    "postalCode": "313001",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 24.5766,
+    "longitude": 73.6831
+  },
+  "hasMap": "https://maps.app.goo.gl/EXAMPLE2",
+  "servesCuisine": [
+    "Rajasthani",
+    "North Indian",
+    "Continental"
+  ],
+  "priceRange": "₹₹",
+  "menu": "https://example-restaurant.com/menu/",
+  "acceptsReservations": "https://example-restaurant.com/reserve/",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "12:00",
+      "closes": "23:59"
+    }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/examplerooftop",
+    "https://www.zomato.com/udaipur/EXAMPLE"
+  ]
+}

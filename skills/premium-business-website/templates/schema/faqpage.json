@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you provide airport pickup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, on request for ₹900 each way. Message us on WhatsApp with your flight details."
+      }
+    }
+  ]
+}
