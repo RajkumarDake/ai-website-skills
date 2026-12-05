@@ -12,7 +12,13 @@
 | **Any agent** | Claude Code (paid), Codex, Google Antigravity, OpenCode (free/open-source), Kilo Code, Cursor, Cline, Continue, Copilot, Gemini CLI. "All perform almost the same." Free offers change; his channel keeps a "code with AI for free" playlist. |
 
 ## 0. Install once
-Git (Windows: Git for Windows; Mac: `brew install git`), Node.js LTS, VS Code (or Antigravity or Zed), and an AI agent. Video 2 also installs the **Astro** editor extension. The Source Control tab is Git.
+Git (Windows: Git for Windows; Mac: `brew install git`), Node.js LTS, VS Code (or Antigravity or Zed), and an AI agent. Video 2 also installs the **Astro** editor extension. The Source Control tab is Git; if a project has no repo yet, Source Control shows an **Initialize** button. A terminal with tabs (he uses tmux) is optional.
+
+**Manual setup, as shown in the videos** (the scaffold below automates it):
+1. Create a folder named after the domain (e.g. `fontfinderai.com`). You can rename later and ask the AI to update the name.
+2. In a terminal type `cd ` and drag the folder in (Windows: same in PowerShell), Enter.
+3. Paste the install command from the Astro docs (`npm create astro@latest`), answer `.` for the current directory, Enter through the template (basics), and answer **Yes** to "Initialize git".
+4. Open the folder in the editor: `code .` (VS Code), `antigravity .` (Antigravity), or drag the folder onto the editor icon. In VS Code, use the + in the terminal panel for a second terminal.
 
 ## 1. Scaffold (one command, done by this skill)
 ```bash
@@ -33,7 +39,7 @@ The script does the same things the videos do by hand:
 
 ## 2. Build prompt (PLAN mode first)
 1. Fill `WEBSITE_BRIEF.md`: name, domain, description, every feature, competitor URLs and flaws, variant pages, static or dynamic.
-2. Open the agent in the folder (`claude`, `codex`, `gemini`, `opencode`). Switch to **plan mode**; in Claude Code that is Shift+Tab.
+2. Open the agent in the folder (`claude`, `codex`, `gemini`, `opencode`). Switch to **plan mode**; in Claude Code that is Shift+Tab. If your agent has no plan mode, send the prompt directly. He keeps his prompts in a notes app (Notion) and copies them from there. In Claude Code, Shift+Enter adds a new line, so you can paste a snippet and then type the instruction under it.
 3. Paste **templates/prompts.md §1**.
    - **Keep the first line exactly as it is.**
    - Change the Name, Domain, Website Description and competitor URL.
@@ -45,6 +51,7 @@ The script does the same things the videos do by hand:
    - hosting: Pages if static, Workers if it needs a backend (uploads, APIs)
 5. Ask for **separate pages for each feature variant**, e.g. /font-finder-by-image, /from-url, /from-pdf.
 6. Approve the plan. The agent writes code, fixes its own errors, and tests in a browser (video 1: probably Playwright; video 2: mobile plus light/dark).
+7. What one plan-mode build produced in video 2 (font finder): light + dark mode, a separate page per font, a Tools page listing the variant tools, a blog section, matching against ~1,900 fonts, a free-fonts-only filter, and a download button that goes to Google Fonts.
 
 ## 3. Review and iterate (until it beats every competitor)
 - Run `npm run dev` and open http://localhost:4321 (or the URL the agent prints).
@@ -56,14 +63,16 @@ The script does the same things the videos do by hand:
 - Always add:
   - **Dark mode with a toggle** (a "must-have"; video 1 added keyboard shortcut D)
   - **Mobile responsive.** In DevTools, use the device toolbar (e.g. iPhone 14 Pro Max) and refresh. If anything goes off-screen, prompt "the website is not mobile responsive". Most users are on mobile, and Google and AdSense check this.
-  - Keyboard shortcuts and small delights where they fit (video 1: G guide, F fullscreen, Esc clears)
+  - Keyboard shortcuts and small delights where they fit (video 1: G guide, C, F fullscreen, D dark mode, 1/2/3 to switch units, pointer/marker guides, Esc clears them)
 - **Multi-language** (optional, for ranking in other countries): §13 (i18n + hreflang) or §14 (convert to a single other-language site on its own domain).
 - Must stay an **MPA**. Repeat "This website should be MPA (multi-page application) for best SEO" in prompts that create pages.
 
 ## 4. Favicon + logo
+Without its own favicon the site doesn't look branded (video 1). Even if the agent generated a favicon during the build, replace it with your own (video 2).
+
 1. **logofa.st**:
    - pick an icon that matches the tool (a ruler for a ruler site) and choose preset 1 / "Simple"
-   - background radius about 60 (rounded), padding 0, shadow none
+   - adjust the icon size and border width; background radius about 60 (rounded), padding 0, shadow none
    - colours to match the theme (black/white with the Vercel design)
    - download the PNG, and also the SVG
 2. **realfavicongenerator.net**: upload the PNG, set the app name and a SHORT name, Next, then Download (zip), and copy the HTML snippet.
@@ -77,6 +86,7 @@ The script does the same things the videos do by hand:
   - Source Control → Discard all changes (the arrow by "Changes") reverts everything to the last commit.
   - The per-file arrow reverts one file.
   This costs no tokens.
+- Already committed something bad? Use the graph view to inspect any commit and go back to an older one (video 1). Added: the CLI equivalent is `git revert <sha>` or `git reset --hard <sha>`.
 - CLI equivalents: `git add -A && git commit -m "msg"`, `git restore .`, `git log --oneline`.
 - **GitHub backup (optional, video 2):**
   1. Install the GitHub CLI:

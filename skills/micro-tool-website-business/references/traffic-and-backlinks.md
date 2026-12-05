@@ -25,6 +25,8 @@ Added, to avoid bans and spam flags:
 ## 3. The interlinking trick: your own portfolio
 You're building 12+ tools, so link them to each other **where it really helps the user** (related tools only). When one site ranks, it passes trust to the others.
 
+He claims this trick is what cuts a ranking that would take about a year down to roughly 2–4 months (video 2; his claim, not a guarantee).
+
 **Drip schedule** (adding 12 links at once was treated as link spam, and his rankings dropped):
 
 | When | Action |

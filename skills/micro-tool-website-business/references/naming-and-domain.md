@@ -8,7 +8,7 @@ In these videos the brand name *is* the exact-match .com, and the site name and 
 3. **Generate modifiers** (or run `python3 scripts/google_suggest.py "<kw>"`):
    - **SPACE before the keyword** in Google gives prefixes people really type: *real / free / accurate / actual / PD / 12 inch* online ruler. These make the **best names**.
    - **Keyword + SPACE** gives suffixes (*cm, inches, vertical, camera*). These are usually **too specific**: the name would make the site look like it does only one unit or format.
-   - **A letter before the keyword** (a, b, c … z): e.g. "a" → *accurate online ruler*.
+   - **A letter or word before the keyword** ("the", "a", then b, c … z): e.g. "a" → *accurate online ruler*.
    - Short brandable add-ons like **AI**, **free** or **real** work (fontfinderai, freefontdetector).
 4. **Apply the rules:**
    - **.com only.** In his experience it is the easiest to rank and the most trusted. His early .xyz sites never ranked.
@@ -36,7 +36,7 @@ In these videos the brand name *is* the exact-match .com, and the site name and 
 | GoDaddy | UPI | paid extra | ₹1029 | ~₹1500 |
 | BigRock | UPI, net banking | ₹500 extra (remove it on a tight budget) | ₹749 + tax = ₹883 | ₹1000–1500 |
 
-Video 1 also saw GoDaddy ₹129 and resellers at ₹400–600. Those resellers buy in bulk, give weaker service, and are fine when broke. Transfer the domain to a main registrar after a year if the site works.
+Video 1 also saw GoDaddy ₹129 (3-year trap; set it to 1 year), BigRock ₹883 and Hostinger ₹904 including tax, and bought at BigRock with UPI. It also mentions resellers at ₹400–600. Those resellers buy in bulk, give weaker service, and are fine when broke. Transfer the domain to a main registrar after a year if the site works.
 
 **Checklist at checkout:**
 - Check the spelling carefully; it can't be changed after paying.
@@ -57,5 +57,7 @@ Video 1 also saw GoDaddy ₹129 and resellers at ₹400–600. Those resellers b
 4. Copy the 2 Cloudflare nameservers. At the registrar, open **Nameservers / Custom nameservers**, paste NS1 into slot 1 and NS2 into slot 2, clear the rest, and save.
    - BigRock: Manage → Name Servers.
    - Spaceship: Nameservers & DNS → Change → Custom.
+   - Any other registrar: search "<registrar> change nameservers" or ask Gemini/ChatGPT; the flow is the same (video 1).
+   - After saving, cross-check that the registrar shows exactly the two Cloudflare nameservers (video 1).
 5. Click "I've updated my nameservers". New domains propagate in seconds to about 10 minutes (the UI says up to 48–72 h). Changing NS on an **old** domain can really take 48 h. If the registrar warns about it, verify the registrant email.
 6. Then attach the custom domain to the Pages/Worker project (see hosting-and-deploy.md).

@@ -3,7 +3,7 @@
 The videos call this the hardest step: "the rest is easy."
 
 ## A. Sources of problems
-1. **Your own problems.** These have the highest success rate. When you hit a problem you Google it, and that search is the signal. Example: he had no ruler, searched "online scale", and found ugly ruler sites, which led to realonlineruler.com.
+1. **Your own problems.** These have the highest success rate. When you hit a problem you Google it, and that search is the signal. Example: he had no ruler, searched "online scale", and found ugly ruler sites, which led to realonlineruler.com. He says the tools he built for his own problems are the ones that lasted longest for him.
 2. **Your field.** As a YouTuber he wanted the fonts in other creators' thumbnails, which led to a font finder. A lawyer, doctor, CA, business owner or developer will each meet different problems, so ideas stay unique.
 3. **Friends and family:** ask what annoys them.
 4. **Reddit / Quora mining:** Google this, with the quotes:
@@ -32,10 +32,12 @@ Keep only problems that are **small** (fewer searchers means less competition an
    - layout shifts on mobile
    - paid-only results with no "free only" filter
    - too bloated (a SaaS, not a micro-tool)
+   - shows "Unknown device" and silently falls back to a default (96 ppi), so measurements are wrong; beat it with better auto-detection/calibration (video 1)
    Also note their good ideas worth matching (e.g. credit-card manual calibration). Your site must cover all their flaws.
 4. **DIY difficulty (SERP intent).** Read pages 1–4 for the keyword.
    - Good signs: top results don't have the exact keyword in their domain (e.g. a multi-tool site where your tool is one page, or an old high-authority site), or they are .net/.in.
    - Golden keyword: off-intent results on pages 1–3 such as Play Store links, PDFs, blogs, odd sites, **Reddit or Quora threads**, or a government page by page 4. That means Google has nothing good to show. Reddit on page 1–2 is best; page 3 is OK but harder.
+   - A site on a free subdomain (video 2 saw a `*.vercel.app` link on page 3) ranking for the keyword is another sign the competition is weak.
 5. **Competitor traffic.** Use the Ahrefs Website Traffic Checker. Paste the closest competitor's URL and read monthly organic traffic, top keywords, countries and the trend. Example: a font detector grew from 3.8k (Mar 2025) to ~51k a month, so the keyword has potential. If a page-2 site still gets traffic, you can rank too.
 6. **Expand features from the keyword list.** Related terms reveal variants. "Font finder" led to: by image, by URL/website, from PDF, from GIF, and a logo font finder. Plan **one page per variant**, so you rank for each.
 7. **Supporting keywords.**

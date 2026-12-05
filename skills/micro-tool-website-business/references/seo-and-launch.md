@@ -37,6 +37,8 @@
   - Uses `@astrojs/sitemap` (the scaffold adds it; it needs `site` in the config). It outputs `sitemap-index.xml` plus `sitemap-0.xml`.
   - It exists only after `npm run build`; view it with `npm run preview`.
   - Prompt wording from video 2: "create sitemap.xml for this website, use the Astro Docs MCP to check how to add it".
+- **Why both:** Googlebot reads `/robots.txt` first, follows its `Sitemap:` line, and gets every URL in one place. Without a sitemap it has to discover pages link by link and sometimes misses them (both videos).
+- **Small vs large sites:** a small site may produce a single sitemap file. A large or dynamic site gets `sitemap-index.xml` plus `sitemap-0.xml`, … because one sitemap file can only hold a limited number of URLs. Submit whatever your robots.txt points to (video 2).
 - **robots.txt:**
   - Lives in `public/robots.txt`. It allows crawling, disallows private areas (e.g. admin) and includes a `Sitemap: https://<domain>/sitemap-index.xml` line.
   - Create the sitemap first, then robots with its link.
@@ -50,11 +52,14 @@
 4. Web stream: https + the domain without https in the field, plus a stream name.
 5. Create & continue → Install manually → copy the gtag snippet.
 
+Video 1 path for a first-time user: analytics.google.com → **Start measuring** → account name → property name + time zone → industry (Computer), size Small, objectives → Create → accept the terms → Web stream.
+
 **Add it to the site:**
 1. New session, then "add this Google Analytics code in this website" plus the snippet.
 2. Commit, then `npm run deploy`.
 3. View Page Source on the live domain and search for the G- id.
-4. GA: Test installation → Confirm.
+4. GA: Test installation → "Google tag detected" → Confirm → Next → Continue to Home. "Data collection pending" right after setup is normal.
+5. Some of the first "users" you see are bots (video 1). With several sites, switch between them with **All accounts** (video 2).
 
 **Reports:**
 - Realtime (active users in the last 30 minutes), daily active users
@@ -77,6 +82,7 @@
 5. **Data:**
    - Performance data appears after about 2 days. Track queries, clicks, impressions and average position over 28 days, per country.
    - The favicon appears in results on its own after about 7–14 days. Don't fiddle; he broke things trying.
+   - Check **Messages** (the notifications bell) and the indexing reports. GSC is where Google tells you about errors that stop a page from being indexed (video 2).
 
 ## 8. Bing Webmaster Tools
 1. bing.com/webmasters → Get started → sign in with Google → Add site → **Import from Google Search Console**.

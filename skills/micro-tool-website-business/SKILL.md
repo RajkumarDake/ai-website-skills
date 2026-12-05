@@ -3,7 +3,7 @@ name: micro-tool-website-business
 description: Use when someone wants to earn passive income (or build a live-project portfolio) by shipping small single-purpose "micro-tool" websites with an AI coding agent. Covers finding a problem, keyword research, naming the .com, building with Astro + Tailwind, on-page SEO, free Cloudflare hosting, Search Console and Bing, backlinks, and Google AdSense. Distilled from Compile Future's "0 Jobs to ₹4L/Month" and "0 Jobs to ₹50 LPA" videos.
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   source: "Compile Future (YouTube) tDeLeyPvZn0 + MeplZvhGkQI, plus the prompts/checklist from compilefuture.com"
   works_with: "Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Antigravity, Hermes, any agent that reads SKILL.md"
 ---

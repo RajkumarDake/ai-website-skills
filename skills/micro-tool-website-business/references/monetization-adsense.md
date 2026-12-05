@@ -59,7 +59,7 @@ Real money needs about **100–200 visitors a day**. 10 a day is only about ₹1
 1. AdSense → Ads → **By site** → **Get code**. Copy the FULL snippet, top to bottom.
 2. Agent prompt §17: "This is my Auto Ads AdSense code, please implement it". It goes in `<head>` on every page.
 3. Commit, `npm run deploy`.
-4. AdSense → Ads → the site → **Edit** → turn on **Auto ads** and **auto-optimise**, leave everything else at default → **Apply to site** → Save / Apply now.
+4. AdSense → Ads → the site → **Edit** → turn on **Auto ads** and **auto-optimise**, leave everything else at default → **Apply to site** → Save / Apply now. The Edit screen previews where ads will appear on your pages.
 5. Don't place ad units by hand; Google's automatic placement is optimised.
 6. Monitor:
    - AdSense earnings, updated daily
